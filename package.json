@@ -2,7 +2,7 @@
   "name": "eat-and-split-app",
   "version": "1.0.0",
   "description": "A modern bill-splitting application built with React",
-  "author": "Anushka Bhat",
+  "author": "Satvik Rastogi",
   "private": true,
   "dependencies": {
     "lucide-react": "^0.263.1",
